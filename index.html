@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sumfolio: Checkbook Register — Private USD Check Ledger for iPhone &amp; iPad</title>
+<style>
+  :root {
+    --paper: #FAF6EE;
+    --paper-card: #FFFFFF;
+    --navy-top: #203156;
+    --navy-deep: #111C33;
+    --gold: #D2AA67;
+    --cognac: #8F4A1A;
+    --ink: #171614;
+    --ink-muted: #5A5349;
+    --rule: #DDD3C2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 36px 20px 56px;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.65;
+  }
+  h1, h2 {
+    color: var(--navy-deep);
+    font-family: "New York", Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+  a { color: var(--cognac); font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .hero {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 32px;
+    align-items: center;
+    background: linear-gradient(145deg, var(--navy-top) 0%, var(--navy-deep) 100%);
+    color: #F7F2E8;
+    border-radius: 24px;
+    padding: 36px 36px;
+    margin-bottom: 28px;
+    border: 1px solid rgba(210, 170, 103, 0.48);
+    box-shadow: 0 22px 48px rgba(17, 28, 51, 0.18);
+  }
+  .hero h1 {
+    color: #F7F2E8;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.14;
+    margin: 0 0 14px;
+  }
+  .hero p {
+    color: rgba(247, 242, 232, 0.88);
+    font-size: 16px;
+    margin: 0 0 20px;
+  }
+  .eyebrow {
+    color: #E8CC94;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+  }
+  .pill {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #F7F2E8;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(210, 170, 103, 0.36);
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+  .stage-card {
+    position: relative;
+    max-width: 310px;
+    margin: 0 auto;
+    border-radius: 22px;
+    overflow: hidden;
+    border: 1px solid rgba(210, 170, 103, 0.45);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42);
+    background: #0C1322;
+  }
+  .stage-card video {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .sound-btn {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background: rgba(17, 28, 51, 0.84);
+    color: #F7F2E8;
+    border: 1px solid rgba(210, 170, 103, 0.55);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 22px;
+  }
+  .box {
+    background: var(--paper-card);
+    border: 1px solid var(--rule);
+    border-radius: 16px;
+    padding: 20px 24px;
+    margin: 0 0 18px;
+  }
+  .grid .box { margin: 0; }
+  .box h2 { font-size: 20px; margin: 0 0 8px; }
+  .box p { margin: 0; color: var(--ink-muted); font-size: 15px; }
+  .nav { margin-top: 14px; font-size: 14px; }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; padding: 26px 22px; }
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">100% Ad-Free · Zero Bank Login · iPhone &amp; iPad</div>
+      <h1>Sumfolio: Checkbook Register</h1>
+      <p>Private-banking craft meets exact penny-level checkbook clarity. Know your true working cash before paper checks and scheduled bills clear at the bank—with zero Plaid bank logins, zero ads, and zero third-party servers.</p>
+      <div class="pill-row">
+        <span class="pill">Cleared vs. Working Balance</span>
+        <span class="pill">31-Day Smooth Cashflow Tide</span>
+        <span class="pill">Exact $0.00 Statement Match</span>
+        <span class="pill">Rolling-10 Local Vault</span>
+      </div>
+    </div>
+    <div class="stage-card">
+      <video id="promoFilm" src="Sumfolio-Promo-Film-60fps.mp4" autoplay loop muted playsinline preload="metadata"></video>
+      <button class="sound-btn" id="soundToggle" type="button" onclick="const v=document.getElementById('promoFilm');v.muted=!v.muted;this.textContent=v.muted?'Tap for Sound ♪':'Sound On ♪';">Tap for Sound ♪</button>
+    </div>
+  </section>
+
+  <div class="grid">
+    <div class="box">
+      <h2>Three Balances &amp; 30-Day Spending</h2>
+      <p>One-tap fountain-pen clearing separates bank-posted items from outstanding checks, paired with a monotone cubic 31-day cashflow tide curve and instant 30-day category breakdown.</p>
+    </div>
+    <div class="box">
+      <h2>Exact $0.00 Statement Reconciliation</h2>
+      <p>Smart Difference Detective automatically spots single-check, two-item, or sign-flip matches so monthly statements close to $0.00 with immutable snapshots and US Letter vector PDFs.</p>
+    </div>
+    <div class="box">
+      <h2>Cycle-Locked Recurring Bills</h2>
+      <p>Schedule weekly, biweekly, every 4 weeks, monthly, quarterly, or yearly bills and paychecks with cycle-window duplicate protection and atomic two-account transfers.</p>
+    </div>
+    <div class="box">
+      <h2>Rolling-10 Vault &amp; Private iCloud</h2>
+      <p>64-bit integer cent SQLite storage on your device with 10 automatic local rollback snapshots, checksum JSON backups, UTF-8 CSV mapping, Face ID lock, and optional private iCloud Drive sync.</p>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>Support &amp; Legal</h2>
+    <p>Customer Support Email: <a href="mailto:xiangmucheng001@gmail.com">xiangmucheng001@gmail.com</a></p>
+    <p class="nav"><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="support.html">Support</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a></p>
+  </div>
+</body>
+</html>
